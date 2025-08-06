@@ -6,7 +6,7 @@ DSCE Nexus is a project repository designed to streamline and manage various dev
 
 Check out the live project here: [EduConnect](https://edu-connet-c5ct.vercel.app/)
 
-User Interface 
+User Interface :
 <img width="1883" height="932" alt="image" src="https://github.com/user-attachments/assets/4df735cc-6472-495b-994b-7c72e9f36c2c" />
 
 ---
@@ -69,6 +69,7 @@ To lint the project, use:
 ```bash
 npm run lint
 ```
+
 
 
 
