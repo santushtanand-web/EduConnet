@@ -4,7 +4,7 @@ DSCE Nexus is a project repository designed to streamline and manage various dev
 
 ## 🚀 Live Demo
 
-Check out the live project here: 
+Check out the live project here: [EduConnect](https://edu-connet-c5ct.vercel.app/)
 
 ## Features
 
@@ -64,4 +64,5 @@ To lint the project, use:
 ```bash
 npm run lint
 ```
+
 
